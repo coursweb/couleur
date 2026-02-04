@@ -15,13 +15,13 @@ Selon Pastoureau, dans la culture européenne, il existe six couleurs principale
 - Depuis environ 1890, le bleu est la couleur préférée partout en occident.
 - Dans le passé, le bleu était difficile à fabriquer, c'est pourquoi il n'a pas joué un rôle important.
 - Dans les langues romanes, le bleu vient du germanique (*blau*) ou arabe (*azraq*). Pour les romains, le bleu est attribué aux barbares.
-- Le bleu est réhabilité au 12e et 13e siècle, selon Pastoureau pour des raisons religieuses. Désormais on peint les ciels en bleu, et le bleu vient symboliser la Vierge. Le bleu est utilisé dans des vitraux d'église.
-- Les conséquences économiques sont importantes, la demande de guède (une plante utilisée comme colorant) explose, sa culture devient industrielle.
+- Le bleu est réhabilité au 12e et 13e siècle, selon Pastoureau pour des raisons religieuses. Désormais on peint les ciels en bleu, et le bleu vient symboliser la Vierge. Le bleu est utilisé dans des vitraux d'église (comme le [bleu de Chartres](https://fr.wikipedia.org/wiki/Vitraux_de_Chartres)).
+- Les conséquences économiques sont importantes, la demande de guède (le [Pastel des teinturiers](https://fr.wikipedia.org/wiki/Pastel_des_teinturiers), une plante utilisée comme colorant) explose, sa culture devient industrielle.
 - Les valeurs protestantes n'acceptent pas le rouge, les couleurs tolérées sont: blanc, noir, gris, brun... et bleu.
-- Dans les années 1720, un pharmacien de Berlin invente le fameux bleu de Prusse.
-- En France, on importe l'indigo des Antilles et d'Amérique centrale.
-- En 1850 le Jean est inventé à San Franciso par un tailleur juif, Levi-Strauss. Sa toile est teinte à l'indigo.
-- C'est aujourd'hui une couleur consensuelle, adoptée par: l'ONU, l'Unesco, le Conseil de l'Europe, l'Union Européenne...
+- Dans les années 1720, un pharmacien de Berlin invente le fameux [bleu de Prusse](https://fr.wikipedia.org/wiki/Bleu_de_Prusse).
+- En France, on importe l'[indigo](https://fr.wikipedia.org/wiki/Indigo) des Antilles et d'Amérique centrale.
+- Vers 1850 le [blue-jean](https://fr.wikipedia.org/wiki/Pantalon_en_jeans) est inventé aux Etats-Unis par un tailleur juif, Levi-Strauss. Sa toile est teinte à l'indigo.
+- Le bleu aujourd'hui une couleur consensuelle, adoptée par l'ONU, l'Unesco, le Conseil de l'Europe, l'Union Européenne...
 - Même la musique du mot est calme, atténuée: *blue*, en anglais.
 
 ## Demi-couleurs
