@@ -55,13 +55,13 @@ Pour le noir, [son conseil](https://www.instagram.com/p/DTnDgFkCeG_/?utm_source=
 {: .couleurs .noirs}
 
 <style>
-/* Aplats collés, dans un cadre de blanc pur ou de noir pur */
+/* Chaque aplat est entouré d'un bord de blanc pur ou de noir pur */
 .post-content ul.couleurs {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(8em, 1fr));
+  gap: 0.8em;
   margin: 1.5em 0 2.5em;
-  padding: 1.5em;
-  border: 1px solid #888;
+  padding: 0.8em;
   list-style: none;
   print-color-adjust: exact;
 }
@@ -85,11 +85,11 @@ Pour le noir, [son conseil](https://www.instagram.com/p/DTnDgFkCeG_/?utm_source=
 document.querySelectorAll('ul.couleurs li').forEach(function (li) {
   var codes = li.textContent.match(/#[0-9a-f]{6}/gi);
   if (!codes) return;
-  var parts = li.textContent.split(' : ');
+  var parts = li.textContent.split(/\s*:\s*/);
   var name = document.createElement('strong');
   var code = document.createElement('span');
   name.textContent = parts[0];
-  code.textContent = parts[1];
+  code.textContent = parts[1].trim();
   li.replaceChildren(name, ' ', code);
   li.style.background = 'linear-gradient(90deg, ' + codes[0] + ' 50%, ' + codes[codes.length - 1] + ' 50%)';
 });
