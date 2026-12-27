@@ -6,7 +6,7 @@ permalink: blanc-noir.html
 
 Sur l'usage du blanc: 
 
-[https://www.instagram.com/p/DOnwt8rifLl/](https://www.instagram.com/p/DOnwt8rifLl/)
+[https://www.instagram.com/p/DR4bSh3DED_/](https://www.instagram.com/p/DR4bSh3DED_/)
 
 Dans ce post, le designer Milan Dobariya (@mddesigns43) préconise de ne pas utiliser du blanc pur: “stop using pure white — it looks harsh and lifeless”. Il indique que Pantone a désigné comme "Pantone Color of the Year 2026" *Cloud Dancer* : "a soft, breathable off-white with warmth, depth, and character".
 
@@ -51,8 +51,10 @@ Pour le noir, [son conseil](https://www.instagram.com/p/DTnDgFkCeG_/?utm_source=
 - Charcoal Gray : #121212
 - Deep : #101923 <!-- part 2 -->
 - Graphite Black : #1A1A1A
+- Deep Space : #0D0F10
 - Smoky Umber : #191411
 - Mocha Black : #221F1B
+- Inkstone : #1E1E1E
 - Deep Deep Violet : #121016 <!-- part 3 -->
 - Dark Gunmetal : #0b1211
 - Steel Ink : #151517
