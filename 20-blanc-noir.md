@@ -6,7 +6,7 @@ permalink: blanc-noir.html
 
 Sur l'usage du blanc: 
 
-https://www.instagram.com/p/DR4bSh3DED_/
+[https://www.instagram.com/p/DOnwt8rifLl/](https://www.instagram.com/p/DR4bSh3DED_/)
 
 Dans ce post, le designer Milan Dobariya (@mddesigns43) préconise de ne pas utiliser du blanc pur: “stop using pure white — it looks harsh and lifeless”. Il indique que Pantone a désigné comme "Pantone Color of the Year 2026" *Cloud Dancer* : "a soft, breathable off-white with warmth, depth, and character".
 
@@ -14,19 +14,27 @@ Dans ce post, le designer Milan Dobariya (@mddesigns43) préconise de ne pas uti
 > Cloud Dancer feels calm, human, intentional — like air, space, clarity.
 
 - Cloud Dancer : #f0eee9
-- Snow (Softly Radiant) : #fffafa
+- Snow (Softly Radiant) : #fffafa <!-- part 1 - https://www.instagram.com/p/DOnwt8rifLl/ 15.sept.2025 -->
 - Ivory (Warm Elegance) : #fffff0
+- Off White (The soft touch): #FAF9F6
 - Alice Blue (A Hint of Sky) : #f0f8ff
 - Ghost White (Whisper of Cool) : #f8f8ff
-- Marble : #f2f8fc
+- Marble : #f2f8fc <!-- part 2 - 29.oct.2025 -->
 - Winter : #f9fdfe
-- Creamy : #f2f8fc
+- Creamy : #FFFFF5
 - Egg Shell : #f8feff
 - Cultured Gray : #f5f5f5
-- Pearl : #fcfcf7
+- Cold Steel : #F8F7F4
+- Pearl : #fcfcf7 <!-- part 3 - 5.dec.2025 -->
 - Bright Gray : #ededed
 - Anti-Flash White : #f0f2f5
 - Floral White : #fbfaf2
+- Cultured : #F4F7F7
+- Bone White : #F9F6EE <!-- part 4 - https://www.instagram.com/p/DW8vjoSjEXe/ -->
+- Parchment : #FCF5E5
+- Mint Cream : #F5FFFA
+- Greek Villa : #EFEDE2
+- Chantilly Lace : #EEEEE9
 {: .couleurs .blancs}
 
 
