@@ -8,7 +8,9 @@ Quelques informations historiques sur les couleurs, tirées du livre de Michel P
 
 > "L'art, la peinture, la décoration, l'architecture, la publicité bien sûr, mais aussi nos produits de consommation, nos vêtements, nos voitures... Tout est régi par un code non écrit dont les couleurs ont le secret.
 
-Selon Pastoureau, dans la culture européenne, il existe six couleurs principales: bleu, rouge, blanc, vert, jaune, noir. Ces six couleurs de base ont chacune leur identité profonde.
+Selon Pastoureau, dans la culture européenne, il existe six couleurs principales: bleu, rouge, blanc, vert, jaune, noir. 
+
+Ces six couleurs de base ont chacune leur identité profonde.
 
 ## Bleu
 
@@ -21,12 +23,12 @@ Selon Pastoureau, dans la culture européenne, il existe six couleurs principale
 - Dans les années 1720, un pharmacien de Berlin invente le fameux [bleu de Prusse](https://fr.wikipedia.org/wiki/Bleu_de_Prusse).
 - En France, on importe l'[indigo](https://fr.wikipedia.org/wiki/Indigo) des Antilles et d'Amérique centrale.
 - Vers 1850 le [blue-jean](https://fr.wikipedia.org/wiki/Pantalon_en_jeans) est inventé aux Etats-Unis par un tailleur juif, Levi-Strauss. Sa toile est teinte à l'indigo.
-- Le bleu aujourd'hui une couleur consensuelle, adoptée par l'ONU, l'Unesco, le Conseil de l'Europe, l'Union Européenne...
+- Le bleu est aujourd'hui une couleur consensuelle, adoptée par l'ONU, l'Unesco, le Conseil de l'Europe, l'Union Européenne...
 - Même la musique du mot est calme, atténuée: *blue*, en anglais.
 
 ## Demi-couleurs
 
-Les couleurs secondeurs, qu'il définit comme demi-couleurs, ont été nommées plus tardivement.
+Les couleurs secondaires, qu'il définit comme demi-couleurs, ont été nommées plus tardivement.
 
 ### Orange
 
