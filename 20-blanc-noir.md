@@ -27,6 +27,7 @@ Dans ce post, le designer Milan Dobariya (@mddesigns43) préconise de ne pas uti
 - Bright Gray : #ededed
 - Anti-Flash White : #f0f2f5
 - Floral White : #fbfaf2
+{: .couleurs .blancs}
 
 
 Pour le noir, [son conseil](https://www.instagram.com/p/DTnDgFkCeG_/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==): 
@@ -43,3 +44,45 @@ Pour le noir, [son conseil](https://www.instagram.com/p/DTnDgFkCeG_/?utm_source=
 - Dark Gunmetal : #0b1211
 - Steel Ink : #151517
 - Warm Espresso : #110e0c
+{: .couleurs .noirs}
+
+<style>
+/* Aplats collés, dans un cadre de blanc pur ou de noir pur */
+.post-content ul.couleurs {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(8em, 1fr));
+  margin: 1.5em 0 2.5em;
+  padding: 1.5em;
+  border: 1px solid #888;
+  list-style: none;
+  print-color-adjust: exact;
+}
+.post-content ul.blancs { background: #fff; color: #222; }
+.post-content ul.noirs { background: #000; color: #fff; }
+.post-content ul.couleurs li {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  min-height: 7em;
+  margin: 0;
+  padding: 0.75em;
+  font-size: 0.9em;
+  line-height: 1.35;
+}
+.post-content ul.couleurs strong { color: inherit; }
+</style>
+
+<script>
+/* Colore chaque ligne « Nom : #code » (deux codes = deux moitiés) */
+document.querySelectorAll('ul.couleurs li').forEach(function (li) {
+  var codes = li.textContent.match(/#[0-9a-f]{6}/gi);
+  if (!codes) return;
+  var parts = li.textContent.split(' : ');
+  var name = document.createElement('strong');
+  var code = document.createElement('span');
+  name.textContent = parts[0];
+  code.textContent = parts[1];
+  li.replaceChildren(name, ' ', code);
+  li.style.background = 'linear-gradient(90deg, ' + codes[0] + ' 50%, ' + codes[codes.length - 1] + ' 50%)';
+});
+</script>
