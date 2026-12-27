@@ -71,7 +71,7 @@ Pour le noir, [son conseil](https://www.instagram.com/p/DTnDgFkCeG_/?utm_source=
   print-color-adjust: exact;
 }
 .post-content ul.blancs { background: #fff; color: #222; }
-.post-content ul.noirs { background: #000; color: #fff; }
+.post-content ul.noirs { background: #000; color: #aaa; }
 .post-content ul.couleurs li {
   display: flex;
   flex-direction: column;
@@ -83,6 +83,7 @@ Pour le noir, [son conseil](https://www.instagram.com/p/DTnDgFkCeG_/?utm_source=
   line-height: 1.35;
 }
 .post-content ul.couleurs strong { color: inherit; }
+.post-content ul.couleurs span { text-transform: uppercase; }
 </style>
 
 <script>
